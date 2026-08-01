@@ -1,88 +1,362 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Портфолио QA Engineer — тестирование, автоматизация и качество цифровых продуктов."
+    />
+    <meta name="theme-color" content="#050816" />
+    <title>Илья Бабенко — QA Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="space" aria-hidden="true"></canvas>
+    <div class="aurora aurora-one" aria-hidden="true"></div>
+    <div class="aurora aurora-two" aria-hidden="true"></div>
+    <div class="noise" aria-hidden="true"></div>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Benzilya | QA Engineer</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Abel&display=swap" rel="stylesheet">
-    <link href="./normalize.css" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css">
-</head>
-
-<body>
-
-    <header class="header">
-        <div class="container">
-            <div class="nav">
-                <img src="logo.png" alt="Logo">
-
-                <ul class="menu">
-                    <li><a href="https://t.me/benzilya" target="_blank">Telegram</a></li>
-                    <li><a href="mailto:hushrodak@yandex.ru" target="_blank">Email</a></li>
-                    <li><a href="https://vk.com/benzilya" target="_blank">VK</a></li>
-                    <li><a href="https://github.com/Benzilya" target="_blank">Github</a></li>
-                    <li><a href="https://instagram.com/benzilya_" target="_blank">Instagram</a></li>
-                    <li><a href="#">+79287766297</a></li>
-                </ul>
-            </div>
+    <aside class="contact-widget" aria-label="Контакты">
+      <div class="contact-panel" id="contact-panel" aria-hidden="true">
+        <div class="contact-panel-head">
+          <div>
+            <span>COMMUNICATION HUB</span>
+            <strong>Выйти на связь</strong>
+          </div>
+          <span class="signal-dot" aria-label="Онлайн"></span>
         </div>
+        <a href="mailto:hushrodak@yandex.ru">
+          <span class="contact-symbol">@</span>
+          <span><small>EMAIL</small>hushrodak@yandex.ru</span>
+          <b aria-hidden="true">↗</b>
+        </a>
+        <a href="tel:+79287766297">
+          <span class="contact-symbol">TEL</span>
+          <span><small>ТЕЛЕФОН</small>+7 (928) 776-62-97</span>
+          <b aria-hidden="true">↗</b>
+        </a>
+        <a href="https://t.me/benzilya" target="_blank" rel="noreferrer">
+          <span class="contact-symbol">TG</span>
+          <span><small>TELEGRAM</small>@benzilya</span>
+          <b aria-hidden="true">↗</b>
+        </a>
+        <a href="https://github.com/Benzilya" target="_blank" rel="noreferrer">
+          <span class="contact-symbol">GH</span>
+          <span><small>GITHUB</small>github.com/Benzilya</span>
+          <b aria-hidden="true">↗</b>
+        </a>
+        <a href="https://benzilya.github.io" target="_blank" rel="noreferrer">
+          <span class="contact-symbol">WEB</span>
+          <span><small>ПОРТФОЛИО</small>benzilya.github.io</span>
+          <b aria-hidden="true">↗</b>
+        </a>
+      </div>
+      <button
+        class="ufo-button"
+        type="button"
+        aria-expanded="false"
+        aria-controls="contact-panel"
+        aria-label="Открыть контакты"
+      >
+        <span class="ufo-antenna" aria-hidden="true"></span>
+        <span class="ufo-dome" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="ufo-body"><strong>КОНТАКТЫ</strong></span>
+        <span class="ufo-lights" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="ufo-beam" aria-hidden="true"></span>
+      </button>
+    </aside>
+
+    <div class="planet-easter" id="planet-easter" aria-hidden="true">
+      <div class="easter-backdrop" data-easter-close></div>
+      <section class="easter-card" role="dialog" aria-modal="true" aria-labelledby="easter-title">
+        <button class="easter-close" type="button" data-easter-close aria-label="Закрыть">×</button>
+        <div class="easter-gif-ring">
+          <img src="assets/quiet-standard.gif" alt="Мем: тихо и стандартно" />
+          <span aria-hidden="true"></span>
+        </div>
+        <span class="easter-code">QA PROTOCOL / STANDARD_01</span>
+        <h2 id="easter-title">Давай сделаем это<br /><em>тихо и стандартно</em></h2>
+      </section>
+    </div>
+
+    <header class="site-header">
+      <a class="logo" href="#top" aria-label="На главную">
+        <span class="logo-mark">IB</span>
+        <span class="logo-text">QA.SYSTEM</span>
+      </a>
+      <nav class="navigation" aria-label="Основная навигация">
+        <a href="#stack">Стек</a>
+        <a href="#experience">Опыт</a>
+        <a href="#achievements">Достижения</a>
+      </nav>
+      <a class="header-contact" href="mailto:hushrodak@yandex.ru">Связаться</a>
     </header>
 
-    <main class="main">
-        <div class="container main-content">
-
-            <!-- ===== ОБЪЕДИНЁННЫЙ БЛОК ПРОФИЛЯ ===== -->
-            <div class="profile-block">
-                <h2>QA Engineer / Manual / REST API / Web</h2>
-                <h1>Babenko Ilia</h1>
-                <h2>Benzilya</h2>
-
-                <a href="cv_ilia_babenko.doc" download class="cv-button">Download my CV</a>
-
-                <div class="avatar-wrapper">
-                    <img src="avatar.jpg" alt="Avatar">
-                </div>
-
-                <div class="short-info">
-                    <p>Age: 31</p>
-                    <p>Work: QA Engineer</p>
-                    <p>Location: Moscow</p>
-                </div>
-            </div>
-
-            <!-- ===== STACK / TAG LIST ===== -->
-            <div class="stack-list">
-                <h3>Stack</h3>
-                <ul>
-                    <li>DevTools</li>
-                    <li>REST API</li>
-                    <li>Swagger</li>
-                    <li>SOAP UI</li>
-                    <li>ChatGPT</li>
-                    <li>Figma</li>
-                    <li>Miro</li>
-                    <li>PostgreSQL</li>
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>JavaScript</li>
-                    <li>Python</li>
-                    <li>English (B1)</li>
-                </ul>
-            </div>
-
+    <main id="top">
+      <section class="hero section-shell" aria-labelledby="hero-title">
+        <div class="hero-copy reveal visible">
+          <div class="eyebrow"><span></span> Доступен для новых проектов</div>
+          <p class="system-label">QUALITY ASSURANCE ENGINEER / PORTFOLIO 2026</p>
+          <h1 id="hero-title">Илья<br /><span>Бабенко</span></h1>
+          <a class="hero-handle" href="https://t.me/benzilya" target="_blank" rel="noreferrer">@benzilya</a>
+          <p class="hero-lead">
+            Тестирую мобильные и web-продукты, REST API и интеграции.
+            Работаю с логами, сетевым трафиком и тестовой документацией,
+            локализую дефекты и понятно описываю результаты проверки.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#experience">
+              Исследовать опыт <span aria-hidden="true">↗</span>
+            </a>
+            <a class="button button-ghost" href="mailto:hushrodak@yandex.ru">hushrodak@yandex.ru</a>
+          </div>
         </div>
+
+        <div class="hero-orbit reveal visible">
+          <figure class="profile-portrait">
+            <div class="portrait-frame">
+              <img src="assets/ilia-babenko.png" alt="Илья Бабенко за работой" />
+              <span class="portrait-scan" aria-hidden="true"></span>
+            </div>
+            <figcaption><strong>Илья Бабенко</strong><small>QA ENGINEER · MOSCOW</small></figcaption>
+          </figure>
+          <div class="orbit orbit-outer"><i></i></div>
+          <div class="orbit orbit-middle"><i></i></div>
+          <div class="orbit orbit-inner"></div>
+          <button class="planet" type="button" aria-label="Запустить секретный QA-протокол">
+            <span>QA</span>
+            <small>ONLINE</small>
+          </button>
+          <span class="orbit-caption caption-top">BUILD: STABLE</span>
+          <span class="orbit-caption caption-bottom">BUGS DETECTED: 0</span>
+        </div>
+
+        <div class="scroll-cue" aria-hidden="true">
+          <span>SCROLL TO EXPLORE</span><i></i>
+        </div>
+      </section>
+
+      <section class="stats section-shell reveal" aria-label="Ключевые показатели">
+        <article><strong>≈2</strong><span>года совокупной QA-практики</span></article>
+        <article><strong data-count="6" data-suffix="+">0</strong><span>проектов и продуктовых кейсов</span></article>
+        <article><strong data-count="5.24" data-decimals="2" data-suffix=" млн*">0</strong><span>масштаб: я нашёл блокер для 10% сегмента</span></article>
+        <article><strong data-count="15" data-suffix="%">0</strong><span>заказов: я нашёл критический дефект</span></article>
+      </section>
+      <p class="stats-note section-shell">* Оценка масштаба: 10% от 52,4 млн активных пользователей Yandex Go в марте 2025 года. Фактический дефект относился к тестируемому сегменту и определённым моделям устройств. <a href="https://ir.yandex.ru/about/markets" target="_blank" rel="noreferrer">Источник: Яндекс</a>.</p>
+
+      <section id="stack" class="content-section section-shell">
+        <div class="section-heading reveal">
+          <div>
+            <span class="section-index">01 / TOOLKIT</span>
+            <h2>Технологический <em>стек</em></h2>
+          </div>
+          <p>Инструменты, которые превращают качество из предположения в измеримый результат.</p>
+        </div>
+
+        <div class="stack-universe reveal" aria-label="Технологический стек Ильи Бабенко">
+          <div class="stack-coordinate coordinate-x" aria-hidden="true"></div>
+          <div class="stack-coordinate coordinate-y" aria-hidden="true"></div>
+          <div class="stack-ring ring-one" aria-hidden="true"></div>
+          <div class="stack-ring ring-two" aria-hidden="true"></div>
+          <div class="stack-ring ring-three" aria-hidden="true"></div>
+
+          <div class="stack-core" aria-hidden="true">
+            <div class="core-glow"></div>
+            <span>QA</span>
+            <small>STACK ONLINE</small>
+          </div>
+
+          <div class="tool-satellite satellite-1"><span class="tool-code">API</span><strong>Postman</strong></div>
+          <div class="tool-satellite satellite-2"><span class="tool-code">PROXY</span><strong>Charles</strong></div>
+          <div class="tool-satellite satellite-3"><span class="tool-code">WEB</span><strong>DevTools</strong></div>
+          <div class="tool-satellite satellite-4"><span class="tool-code">DB</span><strong>PostgreSQL</strong></div>
+          <div class="tool-satellite satellite-5"><span class="tool-code">QUERY</span><strong>SQL</strong></div>
+          <div class="tool-satellite satellite-6"><span class="tool-code">MOBILE</span><strong>AppMetrica</strong></div>
+          <div class="tool-satellite satellite-7"><span class="tool-code">ANDROID</span><strong>Android Studio</strong></div>
+          <div class="tool-satellite satellite-8"><span class="tool-code">IOS</span><strong>Xcode</strong></div>
+          <div class="tool-satellite satellite-9"><span class="tool-code">VCS</span><strong>Git</strong></div>
+          <div class="tool-satellite satellite-10"><span class="tool-code">LOGS</span><strong>Kibana</strong></div>
+          <div class="tool-satellite satellite-11"><span class="tool-code">AUTO</span><strong>Playwright</strong></div>
+          <div class="tool-satellite satellite-12"><span class="tool-code">AUTO</span><strong>Cypress</strong></div>
+          <div class="tool-satellite satellite-13"><span class="tool-code">AI</span><strong>ChatGPT</strong></div>
+          <div class="tool-satellite satellite-14"><span class="tool-code">AI AGENT</span><strong>Codex</strong></div>
+          <div class="tool-satellite satellite-15"><span class="tool-code">AI</span><strong>Claude Code</strong></div>
+          <div class="tool-satellite satellite-16"><span class="tool-code">DOCS</span><strong>Swagger</strong></div>
+          <div class="tool-satellite satellite-17"><span class="tool-code">BROKER</span><strong>Kafka</strong></div>
+          <div class="tool-satellite satellite-18"><span class="tool-code">ERRORS</span><strong>Sentry</strong></div>
+
+          <span class="stack-status status-top">SYSTEM / TOOLKIT</span>
+          <span class="stack-status status-bottom">40+ MODULES CONNECTED · STATUS: STABLE</span>
+        </div>
+
+        <div class="stack-catalogue reveal" aria-label="Полный список навыков и инструментов">
+          <article><span>01 / API</span><h3>API и протоколы</h3><p>REST API · HTTP/HTTPS · Postman · Swagger · SOAP UI · cURL · JSON</p></article>
+          <article><span>02 / AUTO</span><h3>Автотесты</h3><p>Playwright · Cypress · Python · JavaScript · Postman autotests · CI/CD · GitLab</p></article>
+          <article><span>03 / DATA</span><h3>Данные и интеграции</h3><p>SQL · PostgreSQL · MySQL · Redis · MongoDB · DBeaver · Kafka · YQL</p></article>
+          <article><span>04 / MOBILE</span><h3>Mobile QA</h3><p>Charles · ADB · Android Studio · Xcode · AppMetrica · Firebase Crashlytics · Logcat</p></article>
+          <article><span>05 / OBSERVE</span><h3>Логи и мониторинг</h3><p>DevTools · Kibana · Sentry · Grafana · Jaeger · Terminal · Console</p></article>
+          <article><span>06 / PROCESS</span><h3>Процессы</h3><p>Test IT · Яндекс Трекер · Kaiten · Miro · Figma · Git · GitHub · Linux · Bash</p></article>
+          <article class="ai-stack-card"><span>07 / AI-ASSISTED QA</span><h3>Работа с ИИ и вайбкодинг</h3><p>ChatGPT · Codex · Claude Code · ИИ-агенты · Построение каркасов сайтов · Анализ, документация и тестирование результата</p></article>
+          <article class="manual-stack-card"><span>08 / QA PRACTICE</span><h3>Тестирование</h3><p>Функциональное · Smoke · Sanity · Регрессионное · UI · Кроссбраузерное · Тест-дизайн · HTML · Тест-кейсы и чек-листы</p></article>
+        </div>
+      </section>
+
+      <section id="experience" class="content-section section-shell">
+        <div class="section-heading reveal">
+          <div>
+            <span class="section-index">02 / EXPERIENCE</span>
+            <h2>Опыт, который <em>работает</em></h2>
+          </div>
+          <p>Коммерческие мобильные и web-продукты, стажировки и инженерный опыт.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-date"><span>апр — июль 2026</span><i></i></div>
+            <div class="timeline-copy glass-card">
+              <span class="role-label">QA ENGINEER · MOBILE</span>
+              <h3>Yandex Go</h3>
+              <p>Тестировал приложение на iOS и Android, рекламные сценарии и международную версию Yango.</p>
+              <ul>
+                <li>Нашёл блокер авторизации для 8–10% пользователей</li>
+                <li>Выявил отключение Yango для всех пользователей одной ветки</li>
+                <li>Вёл фичу скидочных купонов и параллельные задачи</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-date"><span>окт 2025 — апр 2026</span><i></i></div>
+            <div class="timeline-copy glass-card">
+              <span class="role-label">QA ENGINEER · WEB</span>
+              <h3>Oves Group</h3>
+              <p>Тестировал dev- и production-версии игрового web-продукта: smoke, функциональные и регрессионные проверки.</p>
+              <ul>
+                <li>Проверял REST API через Postman</li>
+                <li>Анализировал трафик в DevTools и Charles</li>
+                <li>Готовил чек-листы и баг-репорты</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-date"><span>дек 2025 — апр 2026</span><i></i></div>
+            <div class="timeline-copy glass-card">
+              <span class="role-label">QA PRACTICE · INTERNSHIPS</span>
+              <h3>QA Studio</h3>
+              <p>Прошёл курс «Инженер по тестированию» и две full-time стажировки на продуктах auto.ae и hiiire.com.</p>
+              <ul>
+                <li>Тестировал UI, API, базы данных и микросервисы</li>
+                <li>Работал с PostgreSQL, Kafka, Kibana и Sentry</li>
+                <li>Оформлял тест-кейсы в Test IT</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-date"><span>проектно · периодически</span><i></i></div>
+            <div class="timeline-copy glass-card">
+              <span class="role-label">FREELANCE · PET PROJECTS · AI-ASSISTED DEVELOPMENT</span>
+              <h3>Проектная QA-практика</h3>
+              <p>Использовал Codex и Claude Code для вайбкодинга и построения каркасов сайтов. Проверял frontend, web- и mobile-версии готовых решений.</p>
+              <ul>
+                <li>Codex и Claude Code: генерация, доработка и рефакторинг интерфейсов</li>
+                <li>Frontend и web: DevTools, Console, Network, адаптивность и кроссбраузерность</li>
+                <li>Mobile: Android и iOS, Charles, проверка UI и функциональных сценариев</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="achievements" class="content-section section-shell">
+        <div class="section-heading reveal">
+          <div>
+            <span class="section-index">03 / IMPACT</span>
+            <h2>Достижения в <em>цифрах</em></h2>
+          </div>
+          <p>Не просто нахожу ошибки — улучшаю систему, в которой они возникают.</p>
+        </div>
+
+        <div class="achievements-grid">
+          <article class="achievement feature glass-card reveal">
+            <span class="achievement-code">IMPACT_01</span>
+            <strong class="impact-scale">≈5,24 млн*</strong>
+            <h3>Я нашёл блокер авторизации</h3>
+            <p>Дефект затрагивал 8–10% тестируемого сегмента и зависел от модели устройства.</p>
+            <div class="data-line"><span style="--value: 82%"></span></div>
+          </article>
+          <article class="achievement glass-card reveal">
+            <span class="achievement-code">IMPACT_02</span>
+            <strong>15%</strong>
+            <h3>Я нашёл критический дефект</h3>
+            <p>Ошибка в ограничении стоимости блокировала около 15% заказов в auto.ae.</p>
+          </article>
+          <article class="achievement glass-card reveal">
+            <span class="achievement-code">IMPACT_03</span>
+            <strong>2</strong>
+            <h3>Full-time стажировки</h3>
+            <p>Реальные продукты auto.ae и hiiire.com с ежедневной работой в командах.</p>
+          </article>
+          <article class="achievement wide glass-card reveal">
+            <div>
+              <span class="achievement-code">IMPACT_04</span>
+              <strong>Yango</strong>
+            </div>
+            <div>
+              <h3>Блокер международной версии</h3>
+              <p>Обнаружил disconnect, отключавший приложение для всех пользователей Yango в тестируемой ветке.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section section-shell" aria-labelledby="education-title">
+        <div class="section-heading reveal">
+          <div>
+            <span class="section-index">04 / BACKGROUND</span>
+            <h2 id="education-title">Образование и <em>рост</em></h2>
+          </div>
+          <p>Техническая база, интенсивная QA-практика и английский для международных команд.</p>
+        </div>
+        <div class="education-grid">
+          <article class="glass-card education-card reveal">
+            <span class="achievement-code">EDUCATION</span>
+            <h3>Южный федеральный университет</h3>
+            <p>Магистр, физико-математическое направление.</p>
+          </article>
+          <article class="glass-card education-card reveal">
+            <span class="achievement-code">CERTIFICATES · 2026</span>
+            <h3>QA Studio + продуктовые стажировки</h3>
+            <p>Базовый курс QA Engineer, full-time практика в auto.ae и hiiire.com.</p>
+          </article>
+          <article class="glass-card education-card reveal">
+            <span class="achievement-code">LANGUAGE</span>
+            <h3>English — C1</h3>
+            <p>Продвинутый уровень для документации и профессиональной коммуникации.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact section-shell reveal">
+        <span class="section-index">05 / CONTACT</span>
+        <p>Есть сложный продукт?</p>
+        <h2>Давайте сделаем его<br /><em>надёжнее.</em></h2>
+        <a class="button button-primary" href="mailto:hushrodak@yandex.ru">Обсудить проект <span>↗</span></a>
+        <div class="contact-orbit" aria-hidden="true"></div>
+      </section>
     </main>
 
-    <footer class="footer">
-        <div class="container">
-            <p>Designed & created by myself</p>
-        </div>
+    <footer class="site-footer section-shell">
+      <span>© <span id="year"></span> Илья Бабенко · @benzilya</span>
+      <span>QA ENGINEER · MOSCOW / REMOTE</span>
+      <div><a href="https://github.com/Benzilya" target="_blank" rel="noreferrer">GitHub</a><a href="https://t.me/benzilya" target="_blank" rel="noreferrer">Telegram</a><a href="#top">Наверх ↑</a></div>
     </footer>
 
-</body>
-
+    <script src="script.js"></script>
+  </body>
 </html>
