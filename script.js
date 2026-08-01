@@ -128,7 +128,13 @@ function setEasterOpen(isOpen) {
   planetEaster.classList.toggle("open", isOpen);
   planetEaster.setAttribute("aria-hidden", String(!isOpen));
   document.body.classList.toggle("easter-open", isOpen);
-  easterAudioPlayer.src = isOpen ? easterAudioPlayer.dataset.src : "";
+  if (isOpen) {
+    easterAudioPlayer.currentTime = 0;
+    easterAudioPlayer.play().catch(() => {});
+  } else {
+    easterAudioPlayer.pause();
+    easterAudioPlayer.currentTime = 0;
+  }
   if (isOpen) easterCloseButton.focus();
   else qaPlanet.focus();
 }
