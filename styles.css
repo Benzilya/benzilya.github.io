@@ -158,7 +158,7 @@ h1 span, h2 em, .contact em { color: transparent; font-style: normal; -webkit-te
 
 .hero-orbit { position: relative; aspect-ratio: 1; max-width: 480px; width: 100%; margin-inline: auto; display: grid; place-items: center; }
 .hero-orbit::before { content: ""; position: absolute; width: 68%; height: 68%; border-radius: 50%; background: radial-gradient(circle, rgba(88,130,255,.17), rgba(39,20,84,.08) 42%, transparent 70%); filter: blur(8px); }
-.profile-portrait { position: absolute; z-index: 8; left: -22%; top: -12%; width: 190px; margin: 0; filter: drop-shadow(0 22px 35px rgba(0,0,0,.48)); animation: portrait-float 6s ease-in-out infinite; }
+.profile-portrait { position: absolute; z-index: 8; left: -22%; top: -2%; width: 190px; margin: 0; filter: drop-shadow(0 22px 35px rgba(0,0,0,.48)); animation: portrait-float 6s ease-in-out infinite; }
 .portrait-frame { position: relative; aspect-ratio: 1; padding: 6px; overflow: hidden; border: 1px solid rgba(92,231,255,.55); border-radius: 50%; background: linear-gradient(145deg, rgba(92,231,255,.25), rgba(105,73,214,.28)); box-shadow: inset 0 0 28px rgba(92,231,255,.16), 0 0 30px rgba(92,231,255,.13); }
 .portrait-frame::before, .portrait-frame::after { content: ""; position: absolute; z-index: 3; inset: -9px; border: 1px dashed rgba(92,231,255,.34); border-radius: 50%; animation: spin 18s linear infinite; }
 .portrait-frame::after { inset: 9px; border-style: solid; border-color: rgba(163,121,255,.28); animation-direction: reverse; animation-duration: 12s; }
@@ -364,7 +364,7 @@ h1 span, h2 em, .contact em { color: transparent; font-style: normal; -webkit-te
   .hero-copy { position: relative; z-index: 3; }
   .hero-orbit { position: absolute; width: 390px; right: -140px; top: 160px; }
   .hero-orbit > :not(.profile-portrait) { opacity: .5; }
-  .profile-portrait { left: -10%; top: -12%; width: 155px; opacity: 1; }
+  .profile-portrait { left: -10%; top: 2%; width: 155px; opacity: 1; }
   .hero-lead { max-width: 570px; }
   .navigation { display: none; }
   .stats { grid-template-columns: repeat(2, 1fr); }
@@ -384,7 +384,7 @@ h1 span, h2 em, .contact em { color: transparent; font-style: normal; -webkit-te
   .hero { min-height: 820px; padding-top: 120px; align-items: start; }
   h1 { font-size: clamp(3.6rem, 19vw, 5.2rem); }
   .hero-orbit { width: 310px; right: -135px; top: 390px; }
-  .profile-portrait { left: -18%; top: -20%; width: 122px; }
+  .profile-portrait { left: -18%; top: -8%; width: 122px; }
   .profile-portrait figcaption small { font-size: 6px; letter-spacing: .07em; }
   .button { width: 100%; }
   .scroll-cue { display: none; }
