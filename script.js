@@ -122,11 +122,19 @@ document.addEventListener("keydown", (event) => {
 const qaPlanet = document.querySelector(".planet");
 const planetEaster = document.querySelector("#planet-easter");
 const easterCloseButton = document.querySelector(".easter-close");
+const easterAudioPlayer = document.querySelector(".easter-audio-player");
 
 function setEasterOpen(isOpen) {
   planetEaster.classList.toggle("open", isOpen);
   planetEaster.setAttribute("aria-hidden", String(!isOpen));
   document.body.classList.toggle("easter-open", isOpen);
+  if (isOpen) {
+    easterAudioPlayer.currentTime = 0;
+    easterAudioPlayer.play().catch(() => {});
+  } else {
+    easterAudioPlayer.pause();
+    easterAudioPlayer.currentTime = 0;
+  }
   if (isOpen) easterCloseButton.focus();
   else qaPlanet.focus();
 }
