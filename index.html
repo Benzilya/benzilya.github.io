@@ -15,7 +15,7 @@
       href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=20260801-mobile" />
+    <link rel="stylesheet" href="styles.css?v=20260803-metrics" />
   </head>
   <body>
     <canvas id="space" aria-hidden="true"></canvas>
@@ -147,10 +147,10 @@
       <section class="stats section-shell reveal" aria-label="Ключевые показатели">
         <article><strong>≈2</strong><span>года совокупной QA-практики</span></article>
         <article><strong data-count="6" data-suffix="+">0</strong><span>проектов и продуктовых кейсов</span></article>
-        <article><strong data-count="5.24" data-decimals="2" data-suffix=" млн*">0</strong><span>масштаб: я нашёл блокер для 10% сегмента</span></article>
-        <article><strong data-count="15" data-suffix="%">0</strong><span>заказов: я нашёл критический дефект</span></article>
+        <article><strong class="stats-case">Баг на 5,24 млн*</strong><span>Ошибка блокировала работу Yandex Go на всех устройствах Huawei</span></article>
+        <article><strong class="stats-case">Блокер регистрации</strong><span>Обнаружил ошибку, полностью блокировавшую регистрацию в иностранном аналоге Яндекс Go — Yango</span></article>
       </section>
-      <p class="stats-note section-shell">* Оценка масштаба: 10% от 52,4 млн активных пользователей Yandex Go в марте 2025 года. Фактический дефект относился к тестируемому сегменту и определённым моделям устройств. <a href="https://ir.yandex.ru/about/markets" target="_blank" rel="noreferrer">Источник: Яндекс</a>.</p>
+      <p class="stats-note section-shell">* Оценка масштаба: 5,24 млн — 10% от 52,4 млн активных пользователей Yandex Go в марте 2025 года. Найденная ошибка блокировала работу Yandex Go на всех устройствах Huawei. <a href="https://ir.yandex.ru/about/markets" target="_blank" rel="noreferrer">Источник данных об аудитории: Яндекс</a>.</p>
 
       <section id="stack" class="content-section section-shell">
         <div class="section-heading reveal">
@@ -226,8 +226,8 @@
               <h3>Yandex Go</h3>
               <p>Тестировал приложение на iOS и Android, рекламные сценарии и международную версию Yango.</p>
               <ul>
-                <li>Нашёл блокер авторизации для 8–10% пользователей</li>
-                <li>Выявил отключение Yango для всех пользователей одной ветки</li>
+                <li>Нашёл баг, блокировавший работу Yandex Go на всех устройствах Huawei</li>
+                <li>Обнаружил ошибку, полностью блокировавшую регистрацию в Yango</li>
                 <li>Вёл фичу скидочных купонов и параллельные задачи</li>
               </ul>
             </div>
@@ -286,16 +286,16 @@
         <div class="achievements-grid">
           <article class="achievement feature glass-card reveal">
             <span class="achievement-code">IMPACT_01</span>
-            <strong class="impact-scale">≈5,24 млн*</strong>
-            <h3>Я нашёл блокер авторизации</h3>
-            <p>Дефект затрагивал 8–10% тестируемого сегмента и зависел от модели устройства.</p>
+            <strong class="impact-scale">Баг на 5,24 млн*</strong>
+            <h3>Блокер для устройств Huawei</h3>
+            <p>Ошибка блокировала работу Yandex Go на всех устройствах Huawei.</p>
             <div class="data-line"><span style="--value: 82%"></span></div>
           </article>
           <article class="achievement glass-card reveal">
             <span class="achievement-code">IMPACT_02</span>
-            <strong>15%</strong>
-            <h3>Я нашёл критический дефект</h3>
-            <p>Ошибка в ограничении стоимости блокировала около 15% заказов в auto.ae.</p>
+            <strong class="impact-word">Yango</strong>
+            <h3>Полный блокер регистрации</h3>
+            <p>Обнаружил ошибку, которая полностью блокировала регистрацию в иностранном аналоге Яндекс Go — Yango.</p>
           </article>
           <article class="achievement glass-card reveal">
             <span class="achievement-code">IMPACT_03</span>
@@ -309,8 +309,8 @@
               <strong>Yango</strong>
             </div>
             <div>
-              <h3>Блокер международной версии</h3>
-              <p>Обнаружил disconnect, отключавший приложение для всех пользователей Yango в тестируемой ветке.</p>
+              <h3>Блокер регистрации в международной версии</h3>
+              <p>Ошибка полностью блокировала регистрацию пользователей в иностранном аналоге Яндекс Go — Yango.</p>
             </div>
           </article>
         </div>
