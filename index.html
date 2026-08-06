@@ -15,7 +15,7 @@
       href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=20260803-metrics" />
+    <link rel="stylesheet" href="styles.css?v=20260806-i18n" />
   </head>
   <body>
     <canvas id="space" aria-hidden="true"></canvas>
@@ -91,13 +91,20 @@
       <a class="logo" href="#top" aria-label="На главную">
         <span class="logo-mark">IB</span>
         <span class="logo-text">QA.SYSTEM</span>
+        <span class="site-version">v1.12.0</span>
       </a>
       <nav class="navigation" aria-label="Основная навигация">
         <a href="#stack">Стек</a>
         <a href="#experience">Опыт</a>
         <a href="#achievements">Достижения</a>
       </nav>
-      <a class="header-contact" href="https://t.me/benzilya" target="_blank" rel="noreferrer">Связаться</a>
+      <div class="header-actions">
+        <div class="language-switch" aria-label="Выбор языка">
+          <span class="active" aria-current="page">RU</span>
+          <a href="en.html" lang="en" hreflang="en">EN</a>
+        </div>
+        <a class="header-contact" href="https://t.me/benzilya" target="_blank" rel="noreferrer">Связаться</a>
+      </div>
     </header>
 
     <main id="top">
@@ -192,9 +199,10 @@
           <div class="tool-satellite satellite-16"><span class="tool-code">DOCS</span><strong>Swagger</strong></div>
           <div class="tool-satellite satellite-17"><span class="tool-code">BROKER</span><strong>Kafka</strong></div>
           <div class="tool-satellite satellite-18"><span class="tool-code">ERRORS</span><strong>Sentry</strong></div>
+          <div class="tool-satellite satellite-19"><span class="tool-code">DELIVERY</span><strong>CI/CD</strong></div>
 
           <span class="stack-status status-top">SYSTEM / TOOLKIT</span>
-          <span class="stack-status status-bottom">40+ MODULES CONNECTED · STATUS: STABLE</span>
+          <span class="stack-status status-bottom">41+ MODULES CONNECTED · STATUS: STABLE</span>
         </div>
 
         <div class="stack-catalogue reveal" aria-label="Полный список навыков и инструментов">
