@@ -8,8 +8,8 @@
   --cyan: #5ce7ff;
   --violet: #9d79ff;
   --green: #65f5c2;
-  --display: "Space Grotesk", sans-serif;
-  --body: "Manrope", sans-serif;
+  --display: "Bahnschrift", "Arial Narrow", "Roboto Condensed", sans-serif;
+  --body: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
 }
 
 * { box-sizing: border-box; }
