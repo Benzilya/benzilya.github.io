@@ -384,27 +384,6 @@ h2 em, .contact em { color: rgba(163, 227, 255, .3); font-style: normal; -webkit
 .contact > p { margin-bottom: 14px; color: #8f9cb3; font-size: 14px; }
 .contact-link { display: inline-block; margin-top: 34px; padding-bottom: 6px; color: var(--cyan); border-bottom: 1px solid rgba(92,231,255,.55); font: 600 14px/1.3 var(--display); transition: color .2s, border-color .2s; }
 .contact-link:hover { color: var(--green); border-color: var(--green); }
-.bug-stomp { position: absolute; z-index: 1; width: 440px; height: 350px; right: 2%; top: 50%; transform: translateY(-50%); pointer-events: none; }
-.stomp-boot { position: absolute; z-index: 5; top: 0; left: 47%; width: 74px; height: 155px; border-radius: 22px 18px 10px 12px; background: linear-gradient(90deg, #11151d, #343a45 45%, #10131a); box-shadow: inset 8px 0 12px rgba(255,255,255,.06), 0 18px 24px rgba(0,0,0,.4); transform-origin: 50% 0; animation: boot-stomp 3.2s cubic-bezier(.45,.02,.4,1) infinite; }
-.stomp-boot::before { content: ""; position: absolute; left: -58px; bottom: -7px; width: 143px; height: 60px; border-radius: 36px 16px 13px 20px; background: linear-gradient(180deg, #323944, #10141b 70%); box-shadow: inset 0 -9px #080a0e, 0 15px 20px rgba(0,0,0,.38); }
-.stomp-boot::after { content: ""; position: absolute; left: -62px; bottom: -13px; width: 151px; height: 15px; border-radius: 5px 5px 12px 12px; background: repeating-linear-gradient(90deg, #05070a 0 12px, #242b31 12px 17px); }
-.stomp-boot span { position: absolute; z-index: 2; left: 13px; top: 24px; width: 44px; height: 10px; border-block: 2px solid #59616d; box-shadow: 0 18px 0 -1px #59616d, 0 36px 0 -1px #59616d; transform: rotate(-7deg); }
-.space-bug { position: absolute; z-index: 3; left: 51%; bottom: 66px; width: 126px; height: 80px; border: 2px solid #8cff27; border-radius: 48% 52% 42% 45%; background: radial-gradient(circle at 35% 30%, #a9ff37 0 5%, #243514 6% 14%, #050706 40%, #000 72%); box-shadow: inset -18px -12px 22px #000, inset 12px 8px 18px rgba(147,255,35,.18), 0 0 24px rgba(139,255,34,.34); transform: translateX(-50%); animation: bug-squash 3.2s ease-in-out infinite; }
-.space-bug::before { content: ""; position: absolute; width: 12px; height: 12px; left: 28px; top: 20px; border-radius: 50%; background: #c7ff3a; box-shadow: 56px 1px #c7ff3a, 0 0 11px #8cff27, 56px 1px 11px #8cff27; }
-.space-bug::after { content: ""; position: absolute; left: 56px; top: -25px; width: 2px; height: 29px; background: #83d92e; box-shadow: 16px 5px #83d92e; transform: rotate(-18deg); }
-.space-bug i { position: absolute; width: 47px; height: 5px; background: #080b08; border: 1px solid #62a528; border-radius: 99px; transform-origin: right center; }
-.space-bug i:nth-child(1) { left: -35px; top: 18px; transform: rotate(22deg); }
-.space-bug i:nth-child(2) { left: -38px; top: 52px; transform: rotate(-20deg); }
-.space-bug i:nth-child(3) { right: -35px; top: 18px; transform: rotate(-22deg); }
-.space-bug i:nth-child(4) { right: -38px; top: 52px; transform: rotate(20deg); }
-.acid-slime { position: absolute; z-index: 2; left: 51%; bottom: 52px; width: 190px; height: 34px; border-radius: 50%; background: radial-gradient(ellipse, #c8ff35 0, #6eca18 42%, rgba(64,159,9,.25) 70%, transparent 72%); filter: drop-shadow(0 0 13px rgba(158,255,38,.68)); opacity: 0; transform: translateX(-50%) scale(.25); animation: slime-spread 3.2s ease-out infinite; }
-.acid-slime i { position: absolute; width: 14px; height: 14px; border-radius: 50%; background: #a7ff2e; box-shadow: 0 0 9px rgba(158,255,38,.75); }
-.acid-slime i:nth-child(1) { left: 8px; top: -8px; }.acid-slime i:nth-child(2) { right: 18px; top: -13px; }.acid-slime i:nth-child(3) { left: 48%; bottom: -9px; }
-.impact-burst { position: absolute; z-index: 4; left: 51%; bottom: 74px; width: 170px; height: 170px; border: 2px solid rgba(188,255,49,.55); border-radius: 50%; opacity: 0; transform: translate(-50%,50%) scale(.2); animation: impact-ring 3.2s ease-out infinite; }
-@keyframes boot-stomp { 0%,32% { transform: translateY(-95px) rotate(7deg); } 44%,68% { transform: translateY(122px) rotate(0); } 82%,100% { transform: translateY(-95px) rotate(7deg); } }
-@keyframes bug-squash { 0%,38% { transform: translateX(-50%) scale(1); opacity: 1; } 45%,68% { transform: translateX(-50%) scale(1.35,.16); opacity: .7; } 76%,100% { transform: translateX(-50%) scale(.5,.08); opacity: 0; } }
-@keyframes slime-spread { 0%,42% { opacity: 0; transform: translateX(-50%) scale(.2); } 52%,78% { opacity: 1; transform: translateX(-50%) scale(1); } 100% { opacity: 0; transform: translateX(-50%) scale(1.15); } }
-@keyframes impact-ring { 0%,43% { opacity: 0; transform: translate(-50%,50%) scale(.2); } 48% { opacity: .85; } 66%,100% { opacity: 0; transform: translate(-50%,50%) scale(1.25); } }
 
 .site-footer { min-height: 115px; display: flex; align-items: center; justify-content: space-between; gap: 25px; color: #68748d; font: 500 9px/1.5 var(--display); letter-spacing: .1em; text-transform: uppercase; }
 .site-footer div { display: flex; gap: 20px; }.site-footer a:hover { color: var(--cyan); }
@@ -431,7 +410,6 @@ h2 em, .contact em { color: rgba(163, 227, 255, .3); font-style: normal; -webkit
   .achievement.feature { grid-column: span 2; grid-row: auto; min-height: 370px; }
   .achievement.wide { grid-column: span 2; }
   .timeline-copy ul { grid-template-columns: 1fr; gap: 9px; }
-  .bug-stomp { right: -55px; width: 380px; }
 }
 
 @media (max-width: 620px) {
@@ -485,9 +463,8 @@ h2 em, .contact em { color: rgba(163, 227, 255, .3); font-style: normal; -webkit
   .achievement.feature, .achievement.wide { grid-column: auto; min-height: 300px; }
   .achievement.wide { display: block; }
   .achievement.wide > div + div { margin-top: 25px; }
-  .contact { margin-top: 105px; padding: 90px 0 355px; min-height: 720px; }
+  .contact { margin-top: 105px; padding: 90px 0; min-height: 420px; }
   .contact h2 br { display: none; }
-  .bug-stomp { width: 320px; height: 285px; right: 50%; top: auto; bottom: 28px; transform: translateX(50%); }
   .education-grid { grid-template-columns: 1fr; }
   .education-card { min-height: 190px; padding: 27px; }
   .site-footer { padding: 32px 0 125px; align-items: flex-start; flex-direction: column; }
