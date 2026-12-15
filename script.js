@@ -91,8 +91,6 @@ const countObserver = new IntersectionObserver(([entry]) => {
 }, { threshold: 0.45 });
 countObserver.observe(stats);
 
-document.querySelector("#year").textContent = new Date().getFullYear();
-
 const contactWidget = document.querySelector(".contact-widget");
 const contactButton = document.querySelector(".ufo-button");
 const contactPanel = document.querySelector("#contact-panel");
