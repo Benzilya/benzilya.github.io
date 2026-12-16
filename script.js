@@ -6,6 +6,7 @@ let width = 0;
 let height = 0;
 let pointerX = 0;
 let pointerY = 0;
+let pointerActive = false;
 
 function resizeSpace() {
   const ratio = Math.min(window.devicePixelRatio || 1, 2);
@@ -29,17 +30,26 @@ function resizeSpace() {
     sparkleDelay: Math.random() * 9000,
     sparkleCycle: Math.random() * 6500 + 5500,
     sparkleDuration: Math.random() * 650 + 850,
+    cursorAffinity: Math.random() * 0.62 + 0.06,
+    cursorPhase: Math.random() * Math.PI * 2,
+    cursorSpeed: Math.random() * 0.004 + 0.0045,
   }));
 }
 
-function drawSparkle(star, x, y, timestamp) {
-  if (!star.sparkle || reducedMotion) return;
+function drawSparkle(star, x, y, timestamp, cursorInfluence) {
+  if (reducedMotion) return;
 
   const cycleTime = (timestamp + star.sparkleDelay) % star.sparkleCycle;
-  if (cycleTime > star.sparkleDuration) return;
+  const ambientProgress = cycleTime / star.sparkleDuration;
+  const ambientPulse = star.sparkle && cycleTime <= star.sparkleDuration
+    ? Math.sin(ambientProgress * Math.PI) ** 3
+    : 0;
+  const cursorWave = (Math.sin(timestamp * star.cursorSpeed + star.cursorPhase) + 1) / 2;
+  const cursorPulse = cursorInfluence > star.cursorAffinity
+    ? cursorInfluence * (0.32 + cursorWave ** 2 * 0.9)
+    : 0;
+  const pulse = Math.min(1.25, Math.max(ambientPulse, cursorPulse));
 
-  const progress = cycleTime / star.sparkleDuration;
-  const pulse = Math.sin(progress * Math.PI) ** 3;
   if (pulse < 0.025) return;
 
   const auraRadius = (9 + star.z * 7) * pulse;
@@ -69,6 +79,7 @@ function drawSparkle(star, x, y, timestamp) {
 
 function drawSpace(timestamp = 0) {
   context.clearRect(0, 0, width, height);
+  const cursorRadius = Math.min(230, Math.max(155, width * 0.16));
   for (const star of stars) {
     if (!reducedMotion) {
       star.y += star.speed * star.z;
@@ -78,7 +89,9 @@ function drawSpace(timestamp = 0) {
     const shiftY = (pointerY - height / 2) * 0.002 * star.z;
     const starX = star.x + shiftX;
     const starY = star.y + shiftY;
-    drawSparkle(star, starX, starY, timestamp);
+    const cursorDistance = pointerActive ? Math.hypot(starX - pointerX, starY - pointerY) : cursorRadius;
+    const cursorInfluence = pointerActive ? Math.max(0, 1 - cursorDistance / cursorRadius) : 0;
+    drawSparkle(star, starX, starY, timestamp, cursorInfluence);
     context.beginPath();
     context.arc(starX, starY, star.z, 0, Math.PI * 2);
     context.fillStyle = `rgba(${star.tint}, ${star.alpha})`;
@@ -91,7 +104,9 @@ window.addEventListener("resize", resizeSpace);
 window.addEventListener("pointermove", (event) => {
   pointerX = event.clientX;
   pointerY = event.clientY;
+  pointerActive = true;
 });
+document.documentElement.addEventListener("pointerleave", () => { pointerActive = false; });
 resizeSpace();
 drawSpace();
 
