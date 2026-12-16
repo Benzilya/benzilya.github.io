@@ -25,10 +25,49 @@ function resizeSpace() {
     speed: Math.random() * 0.12 + 0.025,
     alpha: Math.random() * 0.65 + 0.15,
     tint: Math.random() > 0.84 ? "140, 209, 255" : "224, 234, 255",
+    sparkle: Math.random() < 0.14,
+    sparkleDelay: Math.random() * 9000,
+    sparkleCycle: Math.random() * 6500 + 5500,
+    sparkleDuration: Math.random() * 650 + 850,
   }));
 }
 
-function drawSpace() {
+function drawSparkle(star, x, y, timestamp) {
+  if (!star.sparkle || reducedMotion) return;
+
+  const cycleTime = (timestamp + star.sparkleDelay) % star.sparkleCycle;
+  if (cycleTime > star.sparkleDuration) return;
+
+  const progress = cycleTime / star.sparkleDuration;
+  const pulse = Math.sin(progress * Math.PI) ** 3;
+  if (pulse < 0.025) return;
+
+  const auraRadius = (9 + star.z * 7) * pulse;
+  const rayLength = (4 + star.z * 5) * pulse;
+  const aura = context.createRadialGradient(x, y, 0, x, y, auraRadius);
+  aura.addColorStop(0, `rgba(${star.tint}, ${0.42 * pulse})`);
+  aura.addColorStop(0.35, `rgba(${star.tint}, ${0.16 * pulse})`);
+  aura.addColorStop(1, `rgba(${star.tint}, 0)`);
+
+  context.save();
+  context.globalCompositeOperation = "lighter";
+  context.fillStyle = aura;
+  context.beginPath();
+  context.arc(x, y, auraRadius, 0, Math.PI * 2);
+  context.fill();
+
+  context.strokeStyle = `rgba(${star.tint}, ${0.72 * pulse})`;
+  context.lineWidth = Math.max(0.45, star.z * 0.45);
+  context.beginPath();
+  context.moveTo(x - rayLength, y);
+  context.lineTo(x + rayLength, y);
+  context.moveTo(x, y - rayLength);
+  context.lineTo(x, y + rayLength);
+  context.stroke();
+  context.restore();
+}
+
+function drawSpace(timestamp = 0) {
   context.clearRect(0, 0, width, height);
   for (const star of stars) {
     if (!reducedMotion) {
@@ -37,8 +76,11 @@ function drawSpace() {
     }
     const shiftX = (pointerX - width / 2) * 0.002 * star.z;
     const shiftY = (pointerY - height / 2) * 0.002 * star.z;
+    const starX = star.x + shiftX;
+    const starY = star.y + shiftY;
+    drawSparkle(star, starX, starY, timestamp);
     context.beginPath();
-    context.arc(star.x + shiftX, star.y + shiftY, star.z, 0, Math.PI * 2);
+    context.arc(starX, starY, star.z, 0, Math.PI * 2);
     context.fillStyle = `rgba(${star.tint}, ${star.alpha})`;
     context.fill();
   }
